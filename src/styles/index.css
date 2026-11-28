@@ -1,0 +1,7 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth}
+body{@apply bg-char text-cream font-body antialiased;background-image:radial-gradient(900px 500px at 85% -5%,rgba(201,130,145,.28),transparent),radial-gradient(700px 500px at -5% 40%,rgba(167,142,189,.16),transparent);background-attachment:fixed}
+h1,h2,h3,h4{@apply font-display}
+.hide-sb{scrollbar-width:none}.hide-sb::-webkit-scrollbar{display:none}
+:focus-visible{outline:2px solid #F2B5C1;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
