@@ -7,7 +7,7 @@ export const personal = {
   email: 'niharika8a@gmail.com',
   phone: '+91-9653293904',
   github: 'https://github.com/NiharikaSingh0306',
-  linkedin: '',  // TODO: paste your LinkedIn URL
+  linkedin: '',
   resumeFile: '/resume.pdf',
   profileImage: '/profile.jpg',
   about: [
