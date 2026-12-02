@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { Download, Github, Linkedin, Mail } from 'lucide-react'
+import { Download, Github, Linkedin } from 'lucide-react'
 import { personal as p } from '../data/personal'
 export default function Hero() {
   const [i, setI] = useState(0)
@@ -22,14 +22,21 @@ export default function Hero() {
           <a href="#contact" className={`${btn} border border-rose/50 text-soft hover:bg-rose/10`}>Contact Me</a>
         </div>
         <div className="mt-8 flex gap-4 text-soft">
-          {p.github && <a href={p.github} target="_blank" rel="noreferrer" aria-label="GitHub"><Github /></a>}
-          {p.linkedin && <a href={p.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin /></a>}
-          <a href={`mailto:${p.email}`} aria-label="Email"><Mail /></a>
+          {p.linkedin && (
+            <a
+              href={p.linkedin}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="LinkedIn"
+            >
+              <Linkedin />
+            </a>
+          )}
         </div>
       </div>
       <motion.div animate={{ y: [0, -10, 0] }} transition={{ repeat: Infinity, duration: 6, ease: 'easeInOut' }}
-        className="mx-auto w-64 rounded-[2.5rem] bg-gradient-to-br from-lav to-blush p-3 shadow-2xl shadow-rose/30 md:w-80">
-        <div className="flex aspect-square items-center justify-center overflow-hidden rounded-[2rem] bg-plum">
+        className="mx-auto w-64 rounded-[2.5rem] bg-gradient-to-br from-lav to-blush p-[2px] md:w-80">
+        <div className="flex aspect-square items-center justify-center overflow-hidden rounded-[2.35rem] bg-plum">
           {p.profileImage ? <img src={p.profileImage} alt={p.name} className="h-full w-full object-cover" />
             : <span className="font-display text-7xl font-bold text-soft">NS</span>}
         </div>
