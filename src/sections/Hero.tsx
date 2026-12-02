@@ -37,7 +37,7 @@ export default function Hero() {
       <motion.div animate={{ y: [0, -10, 0] }} transition={{ repeat: Infinity, duration: 6, ease: 'easeInOut' }}
         className="mx-auto w-64 rounded-[2.5rem] bg-gradient-to-br from-lav to-blush p-[2px] md:w-80">
         <div className="flex aspect-square items-center justify-center overflow-hidden rounded-[2.35rem] bg-plum">
-          {p.profileImage ? <img src={p.profileImage} alt={p.name} className="h-full w-full object-cover" />
+          {p.profileImage ? <img src={`${import.meta.env.BASE_URL}${p.profileImage.replace(/^\//, '')}`} alt={p.name} className="h-full w-full object-cover" />
             : <span className="font-display text-7xl font-bold text-soft">NS</span>}
         </div>
       </motion.div>

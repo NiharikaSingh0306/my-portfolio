@@ -60,7 +60,12 @@ export default function ProjectCard({ p }: { p: Project }) {
         </div>
       </div>
       <div className="w-1/5">
-        {p.image ? <img src={p.image} alt={p.title} className="h-full w-full object-cover" draggable={false} />
+        {p.image ? <img
+          src={`${import.meta.env.BASE_URL}${p.image?.replace(/^\//, '')}`}
+          alt={p.title}
+          className="h-full w-full object-cover"
+          draggable={false}
+        />
           : <div className="h-full w-full bg-gradient-to-br from-mauve/60 via-rose/40 to-plum" />}
       </div>
     </article>
