@@ -18,7 +18,10 @@ export default function Hero() {
         <p className="mt-5 max-w-md text-cream/75">{p.tagline}</p>
         <div className="mt-8 flex flex-wrap gap-3">
           <a href="#projects" className={`${btn} bg-gradient-to-r from-rose to-blush text-char shadow-lg shadow-rose/30`}>View Projects</a>
-          <a href={p.resumeFile} download className={`${btn} flex items-center gap-2 border border-mauve text-cream hover:bg-mauve/20`}><Download size={16} />Download Resume</a>
+          <a
+            href={`${import.meta.env.BASE_URL}${p.resumeFile.replace(/^\//, '')}`}
+            download
+          ><Download size={16} />Download Resume</a>
           <a href="#contact" className={`${btn} border border-rose/50 text-soft hover:bg-rose/10`}>Contact Me</a>
         </div>
         <div className="mt-8 flex gap-4 text-soft">
