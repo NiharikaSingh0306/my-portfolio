@@ -8,7 +8,7 @@ export const personal = {
   phone: '+91-9653293904',
   github: 'https://github.com/NiharikaSingh0306',
   linkedin: '',
-  resumeFile: '/resume.pdf',
+  resumeFile: '/NiharikaSingh_12_3_2026.pdf',
   profileImage: '/profile.jpg',
   about: [
     { title: 'Who I am', text: 'An Electronics and Communication Engineering undergraduate at VIT Chennai, graduating in 2027, with a growing interest in software development and intelligent systems.' },
