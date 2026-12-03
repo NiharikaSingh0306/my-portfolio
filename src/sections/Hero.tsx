@@ -21,9 +21,18 @@ export default function Hero() {
           <a
             href={`${import.meta.env.BASE_URL}${p.resumeFile.replace(/^\//, '')}`}
             download
-            className="inline-flex items-center justify-center gap-2 whitespace-nowrap"
-          ><Download size={16} />Download Resume</a>
-          <a href="#contact" className={`${btn} border border-rose/50 text-soft hover:bg-rose/10`}>Contact Me</a>
+            className={`${btn} inline-flex items-center justify-center gap-2 whitespace-nowrap border border-rose/50 text-soft hover:bg-rose/10`}
+          >
+            <Download size={16} />
+            Download Resume
+          </a>
+
+          <a
+            href="#contact"
+            className={`${btn} border border-rose/50 text-soft hover:bg-rose/10`}
+          >
+            Contact Me
+          </a>
         </div>
         <div className="mt-8 flex gap-4 text-soft">
           {p.linkedin && (
