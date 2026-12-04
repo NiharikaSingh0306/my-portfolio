@@ -7,7 +7,7 @@ export const projects: Project[] = [
     description: 'A structured decision-management platform for recording, tracking, and maintaining the history of engineering and team decisions.',
     tags: ['NestJS', 'TypeScript', 'Prisma', 'PostgreSQL'],
     github: 'https://github.com/NiharikaSingh0306/DecisionLedger',
-    image: 'public/projects/dl.png'
+    image: './projects/dl.png'
   },
   {
     title: 'ORBY:Spacecraft Anomaly Detection',
